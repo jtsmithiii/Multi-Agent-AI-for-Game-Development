@@ -141,9 +141,3 @@ After a level choose **NEXT LEVEL**, **RETRY**, **LEVEL SELECT** or **MENU**.
 - Save the Shockwave (M) for when enemies surround you, aim the missiles (N) at Wreckers that are shooting your depot or at enemy tanks with Cells, use the Heavy shell (B) on a Raider or a Wrecker you have lined up, lay mines (C) in the lanes Wreckers use to reach your depot, and pop smoke (V) when you need to escape or to raid unseen.
 - Press Q when your depot is under attack or a rival is closing in: your Raiders come home to defend it. Your own raids lose their help while the call lasts.
 - The standings board (hold Tab) shows each team's Cells so you know who to raid.
-
-## Files
-
-- `tank-battle-solo.html`: the whole game in one file. Open it to play.
-- `build/`: the build and test scripts. `node single_player_game/build/build.mjs` rebuilds the HTML from the source, and `node single_player_game/build/test-modes.mjs` runs the Match and Campaign checks (run both from the project root).
-- `src/`: the game source.
